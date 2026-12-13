@@ -640,7 +640,7 @@ def analyze_drug_interactions(body: InteractionAnalyzeRequest) -> Dict[str, Any]
                     "versions": [],
                     "darija_risk_label": "غير متوفر في قاعدة المعرفة",
                     "darija_explanation": (
-                        f"ما لقيناش دليل مسجل في قاعدة المعرفة (Neo4j KG) على تفاعل بين {drug_a} و {drug_b}. "
+                        f"لم يُعثر على دليل موثق في قاعدة المعرفة (Neo4j KG) على تفاعل بين {drug_a} و {drug_b}. "
                         "يُرجى استشارة الصيدلي أو الطبيب."
                     ),
                     "french_explanation": (
@@ -686,8 +686,8 @@ def analyze_drug_interactions(body: InteractionAnalyzeRequest) -> Dict[str, Any]
                 f"KNOWLEDGE GRAPH EVIDENCE:\n{kg_context}\n\n"
                 "Return ONLY valid JSON with these exact keys:\n"
                 '{"level": "DANGER"|"CAUTION"|"SAFE", '
-                '"darija_risk_label": "short Arabic/Darija risk label", '
-                '"darija_explanation": "clear explanation in Algerian Darija (Arabic script) grounded in the evidence", '
+                '"darija_risk_label": "short Modern Standard Arabic risk label (e.g., خطر مرتفع / تحذير / آمن)", '
+                '"darija_explanation": "clear, professional explanation in Modern Standard Arabic (العربية الفصحى) grounded in the evidence", '
                 '"french_explanation": "clear explanation in French grounded in the evidence", '
                 '"medical_explanation": "clear clinical explanation in English grounded in the evidence"}'
             )

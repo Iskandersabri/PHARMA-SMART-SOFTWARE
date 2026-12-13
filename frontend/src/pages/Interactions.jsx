@@ -544,7 +544,7 @@ const Interactions = () => {
 
                                 <div className="flex bg-zinc-100 dark:bg-zinc-900 p-1 rounded-xl border border-zinc-200/60 dark:border-zinc-800 w-fit self-start sm:self-auto">
                                     {[
-                                        { id: "darija", label: "DARIJA" },
+                                        { id: "darija", label: "ARABIC" },
                                         { id: "french", label: "FRENCH" },
                                         { id: "english", label: "ENGLISH" },
                                     ].map((lang) => {
@@ -628,7 +628,7 @@ const Interactions = () => {
                                                                     <Languages className="w-3.5 h-3.5 text-blue-500" />
                                                                 </div>
                                                                 <p className="text-[11px] font-bold text-zinc-500 dark:text-zinc-400 uppercase tracking-wider">
-                                                                    {selectedLanguage === "darija" ? "Explication en Darija" :
+                                                                    {selectedLanguage === "darija" ? "Explication en Arabe" :
                                                                         selectedLanguage === "french" ? "Explication en Français" :
                                                                             "English Explanation"}
                                                                 </p>
